@@ -14,8 +14,8 @@
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  background-color: #7a919c;
+  min-height: 10vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -35,4 +35,10 @@
   to {
     transform: rotate(360deg);
   }
+}
+.Firstcomponent{
+  background-color: #61dafb;
+}
+.Secondcomponent{
+  background-color: pink;
 }
